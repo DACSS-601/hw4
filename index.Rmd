@@ -1,0 +1,78 @@
+---
+title: "Homework 4: Merging, Aggregating, Reshaping"
+author: "Abhinav Erraguntla"
+output: html_notebook
+---
+
+```{r}
+# Load required library
+library(tidyverse)
+
+# Load the three CIA datasets
+maternal <- read.csv("maternal_mortality.csv")   # maternal mortality data
+life <- read.csv("life_expectancy.csv")          # life expectancy data
+infant <- read.csv("infant_mortality.csv")       # infant mortality data
+
+# Merge all three files by country name and region
+merged_df <- maternal %>%
+  full_join(life, by = c("name", "region")) %>%  # merge maternal + life expectancy
+  full_join(infant, by = c("name", "region"))    # add infant mortality
+
+# Rename columns for clarity
+merged_df <- merged_df %>%
+  rename(
+    country = name,                               # rename name to country
+    maternal_mortality = deaths_per_100000,       # clearer column name
+    life_expectancy = years,                      # clearer column name
+    infant_mortality = deaths_per_1000            # clearer column name
+  )
+
+# Save merged file
+write.csv(merged_df, "merged_data.csv", row.names = FALSE)
+
+# Verify file was created correctly
+file.exists("merged_data.csv")                   # should return TRUE
+head(read.csv("merged_data.csv"))                # preview saved file
+
+```
+
+
+
+```{r}
+# Aggregate using mean (average) by region
+aggregated_df <- merged_df %>%
+  group_by(region) %>%                           # group data by region
+  summarise(
+    avg_maternal_mortality = mean(maternal_mortality, na.rm = TRUE),  # average maternal mortality
+    avg_life_expectancy = mean(life_expectancy, na.rm = TRUE),        # average life expectancy
+    avg_infant_mortality = mean(infant_mortality, na.rm = TRUE)       # average infant mortality
+  )
+
+# Save aggregated file
+write.csv(aggregated_df, "aggregated_data.csv", row.names = FALSE)
+
+# Verify file was created correctly
+file.exists("aggregated_data.csv")               # should return TRUE
+read.csv("aggregated_data.csv")                  # view the result
+```
+
+
+
+```{r}
+# Convert from wide to long format
+long_df <- merged_df %>%
+  select(-region) %>%                            # remove region column
+  pivot_longer(
+    cols = -country,                             # keep country as identifier
+    names_to = "variable",                       # new column for variable names
+    values_to = "value"                          # new column for values
+  )
+
+# Save long format file
+write.csv(long_df, "long_data.csv", row.names = FALSE)
+
+# Verify file was created correctly
+file.exists("long_data.csv")                     # should return TRUE
+head(read.csv("long_data.csv"), 10)              # preview first 10 rows
+```
+

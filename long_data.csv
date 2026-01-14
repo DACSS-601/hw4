@@ -1,0 +1,682 @@
+"country","variable","value"
+"Nigeria","maternal_mortality",993
+"Nigeria","life_expectancy",62.2
+"Nigeria","infant_mortality",53.7
+"Chad","maternal_mortality",748
+"Chad","life_expectancy",60
+"Chad","infant_mortality",62.5
+"South Sudan","maternal_mortality",692
+"South Sudan","life_expectancy",60.3
+"South Sudan","infant_mortality",60.1
+"Central African Republic","maternal_mortality",692
+"Central African Republic","life_expectancy",56.4
+"Central African Republic","infant_mortality",80.5
+"Liberia","maternal_mortality",628
+"Liberia","life_expectancy",61.6
+"Liberia","infant_mortality",55.7
+"Somalia","maternal_mortality",563
+"Somalia","life_expectancy",56.5
+"Somalia","infant_mortality",83.6
+"Afghanistan","maternal_mortality",521
+"Afghanistan","life_expectancy",54.4
+"Afghanistan","infant_mortality",101.3
+"Benin","maternal_mortality",518
+"Benin","life_expectancy",63
+"Benin","infant_mortality",52.9
+"Guinea-Bissau","maternal_mortality",505
+"Guinea-Bissau","life_expectancy",64.5
+"Guinea-Bissau","infant_mortality",46.4
+"Guinea","maternal_mortality",494
+"Guinea","life_expectancy",64.6
+"Guinea","infant_mortality",47
+"Lesotho","maternal_mortality",478
+"Lesotho","life_expectancy",60.2
+"Lesotho","infant_mortality",45.7
+"Madagascar","maternal_mortality",445
+"Madagascar","life_expectancy",68.8
+"Madagascar","infant_mortality",37.5
+"Congo, Democratic Republic of the","maternal_mortality",427
+"Congo, Democratic Republic of the","life_expectancy",62.6
+"Congo, Democratic Republic of the","infant_mortality",57.4
+"Burundi","maternal_mortality",392
+"Burundi","life_expectancy",68.1
+"Burundi","infant_mortality",35.7
+"Mauritania","maternal_mortality",381
+"Mauritania","life_expectancy",65.9
+"Mauritania","infant_mortality",48.9
+"Kenya","maternal_mortality",379
+"Kenya","life_expectancy",70.4
+"Kenya","infant_mortality",26.1
+"Mali","maternal_mortality",367
+"Mali","life_expectancy",63.2
+"Mali","infant_mortality",57.4
+"Cote d'Ivoire","maternal_mortality",359
+"Cote d'Ivoire","life_expectancy",63.2
+"Cote d'Ivoire","infant_mortality",52.5
+"Zimbabwe","maternal_mortality",358
+"Zimbabwe","life_expectancy",67.2
+"Zimbabwe","infant_mortality",33.4
+"Gambia, The","maternal_mortality",354
+"Gambia, The","life_expectancy",68.4
+"Gambia, The","infant_mortality",35.7
+"Sierra Leone","maternal_mortality",354
+"Sierra Leone","life_expectancy",59.4
+"Sierra Leone","infant_mortality",71.2
+"Niger","maternal_mortality",350
+"Niger","life_expectancy",60.9
+"Niger","infant_mortality",64.3
+"Togo","maternal_mortality",349
+"Togo","life_expectancy",72.1
+"Togo","infant_mortality",38.4
+"Haiti","maternal_mortality",328
+"Haiti","life_expectancy",65.6
+"Haiti","infant_mortality",36.8
+"Eritrea","maternal_mortality",291
+"Eritrea","life_expectancy",67.5
+"Eritrea","infant_mortality",39.8
+"Tanzania","maternal_mortality",276
+"Tanzania","life_expectancy",70.8
+"Tanzania","infant_mortality",29.6
+"Nauru","maternal_mortality",273
+"Nauru","life_expectancy",68.6
+"Nauru","infant_mortality",7.6
+"Cameroon","maternal_mortality",258
+"Cameroon","life_expectancy",64.2
+"Cameroon","infant_mortality",46.1
+"Sudan","maternal_mortality",256
+"Sudan","life_expectancy",67.8
+"Sudan","infant_mortality",40.6
+"Burkina Faso","maternal_mortality",242
+"Burkina Faso","life_expectancy",64.2
+"Burkina Faso","infant_mortality",47
+"Congo, Republic of the","maternal_mortality",241
+"Congo, Republic of the","life_expectancy",72.9
+"Congo, Republic of the","infant_mortality",30.6
+"Senegal","maternal_mortality",237
+"Senegal","life_expectancy",70.6
+"Senegal","infant_mortality",31.1
+"Ghana","maternal_mortality",234
+"Ghana","life_expectancy",70.1
+"Ghana","infant_mortality",31.2
+"Gabon","maternal_mortality",233
+"Gabon","life_expectancy",70.4
+"Gabon","infant_mortality",26.9
+"Rwanda","maternal_mortality",229
+"Rwanda","life_expectancy",66.6
+"Rwanda","infant_mortality",24.9
+"Venezuela","maternal_mortality",227
+"Venezuela","life_expectancy",74.5
+"Venezuela","infant_mortality",13.9
+"Malawi","maternal_mortality",225
+"Malawi","life_expectancy",73
+"Malawi","infant_mortality",31.9
+"Ethiopia","maternal_mortality",195
+"Ethiopia","life_expectancy",67.7
+"Ethiopia","infant_mortality",32.6
+"Timor-Leste","maternal_mortality",192
+"Timor-Leste","life_expectancy",70.5
+"Timor-Leste","infant_mortality",32.2
+"Papua New Guinea","maternal_mortality",189
+"Papua New Guinea","life_expectancy",70.1
+"Papua New Guinea","infant_mortality",32
+"Burma","maternal_mortality",185
+"Burma","life_expectancy",70.3
+"Burma","infant_mortality",32.1
+"Angola","maternal_mortality",183
+"Angola","life_expectancy",62.9
+"Angola","infant_mortality",55.6
+"Comoros","maternal_mortality",179
+"Comoros","life_expectancy",67.8
+"Comoros","infant_mortality",54.9
+"Equatorial Guinea","maternal_mortality",174
+"Equatorial Guinea","life_expectancy",63.9
+"Equatorial Guinea","infant_mortality",77.4
+"Uganda","maternal_mortality",170
+"Uganda","life_expectancy",69.7
+"Uganda","infant_mortality",28.5
+"Tuvalu","maternal_mortality",170
+"Tuvalu","life_expectancy",69
+"Tuvalu","infant_mortality",27.8
+"Djibouti","maternal_mortality",162
+"Djibouti","life_expectancy",65.9
+"Djibouti","infant_mortality",45.2
+"Pakistan","maternal_mortality",155
+"Pakistan","life_expectancy",70.3
+"Pakistan","infant_mortality",51.5
+"Marshall Islands","maternal_mortality",155
+"Marshall Islands","life_expectancy",75.2
+"Marshall Islands","infant_mortality",20.6
+"Botswana","maternal_mortality",155
+"Botswana","life_expectancy",66.4
+"Botswana","infant_mortality",23.7
+"Bolivia","maternal_mortality",146
+"Bolivia","life_expectancy",72.5
+"Bolivia","infant_mortality",22.3
+"Nepal","maternal_mortality",142
+"Nepal","life_expectancy",73
+"Nepal","infant_mortality",24
+"Indonesia","maternal_mortality",140
+"Indonesia","life_expectancy",73.6
+"Indonesia","infant_mortality",18.9
+"Namibia","maternal_mortality",139
+"Namibia","life_expectancy",65.9
+"Namibia","infant_mortality",27.9
+"Cambodia","maternal_mortality",137
+"Cambodia","life_expectancy",71.4
+"Cambodia","infant_mortality",27.9
+"Jamaica","maternal_mortality",130
+"Jamaica","life_expectancy",76.3
+"Jamaica","infant_mortality",10.7
+"Micronesia, Federated States of","maternal_mortality",129
+"Micronesia, Federated States of","life_expectancy",75
+"Micronesia, Federated States of","infant_mortality",20.9
+"Dominican Republic","maternal_mortality",124
+"Dominican Republic","life_expectancy",72.6
+"Dominican Republic","infant_mortality",21.7
+"Solomon Islands","maternal_mortality",123
+"Solomon Islands","life_expectancy",77.2
+"Solomon Islands","infant_mortality",19.1
+"South Africa","maternal_mortality",118
+"South Africa","life_expectancy",71.9
+"South Africa","infant_mortality",21.9
+"Eswatini","maternal_mortality",118
+"Eswatini","life_expectancy",60.7
+"Eswatini","infant_mortality",36.7
+"Yemen","maternal_mortality",118
+"Yemen","life_expectancy",68.2
+"Yemen","infant_mortality",44.6
+"Bangladesh","maternal_mortality",115
+"Bangladesh","life_expectancy",75.2
+"Bangladesh","infant_mortality",28.8
+"Laos","maternal_mortality",112
+"Laos","life_expectancy",69
+"Laos","infant_mortality",35.4
+"Samoa","maternal_mortality",101
+"Samoa","life_expectancy",75.7
+"Samoa","infant_mortality",17.3
+"Vanuatu","maternal_mortality",100
+"Vanuatu","life_expectancy",75.7
+"Vanuatu","infant_mortality",13.7
+"Guatemala","maternal_mortality",94
+"Guatemala","life_expectancy",73.5
+"Guatemala","infant_mortality",25
+"Palau","maternal_mortality",89
+"Palau","life_expectancy",75.2
+"Palau","infant_mortality",10.8
+"Zambia","maternal_mortality",85
+"Zambia","life_expectancy",66.9
+"Zambia","infant_mortality",35.6
+"Philippines","maternal_mortality",84
+"Philippines","life_expectancy",70.8
+"Philippines","infant_mortality",22
+"Suriname","maternal_mortality",84
+"Suriname","life_expectancy",72.7
+"Suriname","infant_mortality",29.6
+"Mozambique","maternal_mortality",82
+"Mozambique","life_expectancy",58.3
+"Mozambique","infant_mortality",58.2
+"Kiribati","maternal_mortality",80
+"Kiribati","life_expectancy",68.5
+"Kiribati","infant_mortality",31.5
+"India","maternal_mortality",80
+"India","life_expectancy",68.2
+"India","infant_mortality",30.4
+"Bahamas, The","maternal_mortality",76
+"Bahamas, The","life_expectancy",76.7
+"Bahamas, The","infant_mortality",9.4
+"Guyana","maternal_mortality",75
+"Guyana","life_expectancy",72.4
+"Guyana","infant_mortality",21.1
+"Sao Tome and Principe","maternal_mortality",75
+"Sao Tome and Principe","life_expectancy",67.7
+"Sao Tome and Principe","infant_mortality",42.6
+"Saint Kitts and Nevis","maternal_mortality",74
+"Saint Kitts and Nevis","life_expectancy",77.6
+"Saint Kitts and Nevis","infant_mortality",8
+"Morocco","maternal_mortality",70
+"Morocco","life_expectancy",74.2
+"Morocco","infant_mortality",18.3
+"Belize","maternal_mortality",67
+"Belize","life_expectancy",74.3
+"Belize","infant_mortality",11.3
+"Korea, North","maternal_mortality",67
+"Korea, North","life_expectancy",73.5
+"Korea, North","infant_mortality",15.4
+"Tonga","maternal_mortality",67
+"Tonga","life_expectancy",78
+"Tonga","infant_mortality",11.8
+"Brazil","maternal_mortality",67
+"Brazil","life_expectancy",76.3
+"Brazil","infant_mortality",12.9
+"Iraq","maternal_mortality",66
+"Iraq","life_expectancy",73.7
+"Iraq","infant_mortality",18.7
+"Mauritius","maternal_mortality",66
+"Mauritius","life_expectancy",75.4
+"Mauritius","infant_mortality",11.6
+"Algeria","maternal_mortality",62
+"Algeria","life_expectancy",77.9
+"Algeria","infant_mortality",18.7
+"Nicaragua","maternal_mortality",60
+"Nicaragua","life_expectancy",74.7
+"Nicaragua","infant_mortality",14.4
+"Colombia","maternal_mortality",59
+"Colombia","life_expectancy",74.9
+"Colombia","infant_mortality",11.7
+"Libya","maternal_mortality",59
+"Libya","life_expectancy",77.7
+"Libya","infant_mortality",10.7
+"Paraguay","maternal_mortality",58
+"Paraguay","life_expectancy",78.8
+"Paraguay","infant_mortality",22
+"Saint Vincent and the Grenadines","maternal_mortality",56
+"Saint Vincent and the Grenadines","life_expectancy",77.2
+"Saint Vincent and the Grenadines","infant_mortality",12.3
+"Ecuador","maternal_mortality",55
+"Ecuador","life_expectancy",74.9
+"Ecuador","infant_mortality",11.2
+"Trinidad and Tobago","maternal_mortality",54
+"Trinidad and Tobago","life_expectancy",76.5
+"Trinidad and Tobago","infant_mortality",15.1
+"Peru","maternal_mortality",51
+"Peru","life_expectancy",68.9
+"Peru","infant_mortality",10.8
+"Grenada","maternal_mortality",48
+"Grenada","life_expectancy",76.3
+"Grenada","infant_mortality",9
+"Vietnam","maternal_mortality",48
+"Vietnam","life_expectancy",76.1
+"Vietnam","infant_mortality",14.1
+"Bhutan","maternal_mortality",47
+"Bhutan","life_expectancy",73.7
+"Bhutan","infant_mortality",24.3
+"Honduras","maternal_mortality",47
+"Honduras","life_expectancy",73.1
+"Honduras","infant_mortality",15.4
+"Saint Lucia","maternal_mortality",44
+"Saint Lucia","life_expectancy",79.4
+"Saint Lucia","infant_mortality",11.5
+"Kyrgyzstan","maternal_mortality",42
+"Kyrgyzstan","life_expectancy",72.9
+"Kyrgyzstan","infant_mortality",24.5
+"Mexico","maternal_mortality",42
+"Mexico","life_expectancy",74.6
+"Mexico","infant_mortality",12.1
+"Seychelles","maternal_mortality",42
+"Seychelles","life_expectancy",76.6
+"Seychelles","infant_mortality",10.2
+"Mongolia","maternal_mortality",41
+"Mongolia","life_expectancy",71.9
+"Mongolia","infant_mortality",19.4
+"Cabo Verde","maternal_mortality",40
+"Cabo Verde","life_expectancy",74.3
+"Cabo Verde","infant_mortality",22.4
+"El Salvador","maternal_mortality",39
+"El Salvador","life_expectancy",75.9
+"El Salvador","infant_mortality",11.7
+"Panama","maternal_mortality",37
+"Panama","life_expectancy",79.2
+"Panama","infant_mortality",14.2
+"Dominica","maternal_mortality",36
+"Dominica","life_expectancy",78.7
+"Dominica","infant_mortality",10.7
+"Tunisia","maternal_mortality",36
+"Tunisia","life_expectancy",77.3
+"Tunisia","infant_mortality",11.3
+"Brunei","maternal_mortality",36
+"Brunei","life_expectancy",78.9
+"Brunei","infant_mortality",10
+"Antigua and Barbuda","maternal_mortality",35
+"Antigua and Barbuda","life_expectancy",78.3
+"Antigua and Barbuda","infant_mortality",13.6
+"Cuba","maternal_mortality",35
+"Cuba","life_expectancy",80.1
+"Cuba","infant_mortality",4
+"Barbados","maternal_mortality",35
+"Barbados","life_expectancy",79
+"Barbados","infant_mortality",9.6
+"Thailand","maternal_mortality",34
+"Thailand","life_expectancy",78.2
+"Thailand","infant_mortality",6.3
+"Argentina","maternal_mortality",33
+"Argentina","life_expectancy",78.8
+"Argentina","infant_mortality",9
+"Maldives","maternal_mortality",32
+"Maldives","life_expectancy",77.4
+"Maldives","infant_mortality",24.4
+"Jordan","maternal_mortality",31
+"Jordan","life_expectancy",76.5
+"Jordan","infant_mortality",13.2
+"Fiji","maternal_mortality",30
+"Fiji","life_expectancy",74.8
+"Fiji","infant_mortality",9.7
+"Uzbekistan","maternal_mortality",26
+"Uzbekistan","life_expectancy",76.2
+"Uzbekistan","infant_mortality",18.2
+"Malaysia","maternal_mortality",26
+"Malaysia","life_expectancy",76.6
+"Malaysia","infant_mortality",6.4
+"Costa Rica","maternal_mortality",24
+"Costa Rica","life_expectancy",80.3
+"Costa Rica","infant_mortality",6.7
+"Georgia","maternal_mortality",20
+"Georgia","life_expectancy",72.8
+"Georgia","infant_mortality",21.7
+"Syria","maternal_mortality",20
+"Syria","life_expectancy",74.8
+"Syria","infant_mortality",15.1
+"Latvia","maternal_mortality",19
+"Latvia","life_expectancy",76.4
+"Latvia","infant_mortality",4.7
+"Moldova","maternal_mortality",19
+"Moldova","life_expectancy",70.1
+"Moldova","infant_mortality",13.8
+"Armenia","maternal_mortality",19
+"Armenia","life_expectancy",76.7
+"Armenia","infant_mortality",11.6
+"Sri Lanka","maternal_mortality",18
+"Sri Lanka","life_expectancy",76.8
+"Sri Lanka","infant_mortality",6.8
+"Azerbaijan","maternal_mortality",18
+"Azerbaijan","life_expectancy",75.9
+"Azerbaijan","infant_mortality",10.9
+"Egypt","maternal_mortality",17
+"Egypt","life_expectancy",75
+"Egypt","infant_mortality",16.8
+"Bahrain","maternal_mortality",17
+"Bahrain","life_expectancy",80.4
+"Bahrain","infant_mortality",9.7
+"United States","maternal_mortality",17
+"United States","life_expectancy",80.9
+"United States","infant_mortality",5.1
+"China","maternal_mortality",16
+"China","life_expectancy",78.7
+"China","infant_mortality",6.2
+"West Bank","maternal_mortality",16
+"West Bank","life_expectancy",76.5
+"West Bank","infant_mortality",15.1
+"Gaza Strip","maternal_mortality",16
+"Gaza Strip","life_expectancy",75.5
+"Gaza Strip","infant_mortality",15.1
+"Iran","maternal_mortality",16
+"Iran","life_expectancy",75.6
+"Iran","infant_mortality",14.3
+"Turkey (Turkiye)","maternal_mortality",15
+"Turkey (Turkiye)","life_expectancy",76.7
+"Turkey (Turkiye)","infant_mortality",18.4
+"Uruguay","maternal_mortality",15
+"Uruguay","life_expectancy",78.9
+"Uruguay","infant_mortality",8
+"Portugal","maternal_mortality",15
+"Portugal","life_expectancy",81.9
+"Portugal","infant_mortality",2.4
+"Ukraine","maternal_mortality",15
+"Ukraine","life_expectancy",70.5
+"Ukraine","infant_mortality",8.7
+"Lebanon","maternal_mortality",15
+"Lebanon","life_expectancy",79.2
+"Lebanon","infant_mortality",6.7
+"Cyprus","maternal_mortality",14
+"Cyprus","life_expectancy",80.2
+"Cyprus","infant_mortality",8.1
+"Tajikistan","maternal_mortality",14
+"Tajikistan","life_expectancy",71.9
+"Tajikistan","infant_mortality",21.7
+"Oman","maternal_mortality",13
+"Oman","life_expectancy",77.4
+"Oman","infant_mortality",13.9
+"Canada","maternal_mortality",12
+"Canada","life_expectancy",84.2
+"Canada","infant_mortality",4.3
+"Romania","maternal_mortality",12
+"Romania","life_expectancy",76.9
+"Romania","infant_mortality",5.5
+"Luxembourg","maternal_mortality",12
+"Luxembourg","life_expectancy",83.4
+"Luxembourg","infant_mortality",3.2
+"Hungary","maternal_mortality",12
+"Hungary","life_expectancy",76
+"Hungary","infant_mortality",4.7
+"Andorra","maternal_mortality",11
+"Andorra","life_expectancy",83.8
+"Andorra","infant_mortality",3.3
+"Serbia","maternal_mortality",11
+"Serbia","life_expectancy",75.3
+"Serbia","infant_mortality",4.5
+"Puerto Rico","maternal_mortality",11
+"Puerto Rico","life_expectancy",82.1
+"Puerto Rico","infant_mortality",5.8
+"Chile","maternal_mortality",10
+"Chile","life_expectancy",80.3
+"Chile","infant_mortality",6.3
+"Kazakhstan","maternal_mortality",10
+"Kazakhstan","life_expectancy",73.3
+"Kazakhstan","infant_mortality",8
+"Russia","maternal_mortality",9
+"Russia","life_expectancy",72.3
+"Russia","infant_mortality",6.5
+"Lithuania","maternal_mortality",8
+"Lithuania","life_expectancy",76.1
+"Lithuania","infant_mortality",3.6
+"Kuwait","maternal_mortality",8
+"Kuwait","life_expectancy",79.6
+"Kuwait","infant_mortality",7.2
+"United Kingdom","maternal_mortality",8
+"United Kingdom","life_expectancy",82.2
+"United Kingdom","infant_mortality",3.8
+"Finland","maternal_mortality",8
+"Finland","life_expectancy",82.2
+"Finland","infant_mortality",2.1
+"Malta","maternal_mortality",8
+"Malta","life_expectancy",83.6
+"Malta","infant_mortality",4.4
+"San Marino","maternal_mortality",8
+"San Marino","life_expectancy",84.2
+"San Marino","infant_mortality",6.2
+"France","maternal_mortality",7
+"France","life_expectancy",82.6
+"France","infant_mortality",3.1
+"Albania","maternal_mortality",7
+"Albania","life_expectancy",79.9
+"Albania","infant_mortality",10.3
+"New Zealand","maternal_mortality",7
+"New Zealand","life_expectancy",82.9
+"New Zealand","infant_mortality",3.3
+"Saudi Arabia","maternal_mortality",7
+"Saudi Arabia","life_expectancy",77.2
+"Saudi Arabia","infant_mortality",11.7
+"Italy","maternal_mortality",6
+"Italy","life_expectancy",83
+"Italy","infant_mortality",3.1
+"Bosnia and Herzegovina","maternal_mortality",6
+"Bosnia and Herzegovina","life_expectancy",78.5
+"Bosnia and Herzegovina","infant_mortality",5
+"Montenegro","maternal_mortality",6
+"Montenegro","life_expectancy",78.2
+"Montenegro","infant_mortality",3.2
+"Singapore","maternal_mortality",6
+"Singapore","life_expectancy",86.7
+"Singapore","infant_mortality",1.5
+"Austria","maternal_mortality",6
+"Austria","life_expectancy",82.7
+"Austria","infant_mortality",3.2
+"Bulgaria","maternal_mortality",6
+"Bulgaria","life_expectancy",76.1
+"Bulgaria","infant_mortality",7.7
+"Turkmenistan","maternal_mortality",5
+"Turkmenistan","life_expectancy",72.4
+"Turkmenistan","infant_mortality",35.9
+"Estonia","maternal_mortality",5
+"Estonia","life_expectancy",78.4
+"Estonia","infant_mortality",3.3
+"Greece","maternal_mortality",5
+"Greece","life_expectancy",81.9
+"Greece","infant_mortality",3.4
+"Switzerland","maternal_mortality",5
+"Switzerland","life_expectancy",83.9
+"Switzerland","infant_mortality",3
+"Monaco","maternal_mortality",5
+"Monaco","life_expectancy",89.8
+"Monaco","infant_mortality",1.7
+"Ireland","maternal_mortality",4
+"Ireland","life_expectancy",82
+"Ireland","infant_mortality",3.3
+"Qatar","maternal_mortality",4
+"Qatar","life_expectancy",80.3
+"Qatar","infant_mortality",6.4
+"Netherlands","maternal_mortality",4
+"Netherlands","life_expectancy",81.9
+"Netherlands","infant_mortality",3.6
+"Belgium","maternal_mortality",4
+"Belgium","life_expectancy",82.3
+"Belgium","infant_mortality",3.1
+"Denmark","maternal_mortality",4
+"Denmark","life_expectancy",82.1
+"Denmark","infant_mortality",3
+"Korea, South","maternal_mortality",4
+"Korea, South","life_expectancy",83.4
+"Korea, South","infant_mortality",2.8
+"Sweden","maternal_mortality",4
+"Sweden","life_expectancy",82.9
+"Sweden","infant_mortality",2.3
+"Slovakia","maternal_mortality",4
+"Slovakia","life_expectancy",77.2
+"Slovakia","infant_mortality",5.1
+"Germany","maternal_mortality",4
+"Germany","life_expectancy",81.9
+"Germany","infant_mortality",3.1
+"Japan","maternal_mortality",3
+"Japan","life_expectancy",85.2
+"Japan","infant_mortality",1.9
+"Spain","maternal_mortality",3
+"Spain","life_expectancy",83
+"Spain","infant_mortality",2.4
+"North Macedonia","maternal_mortality",3
+"North Macedonia","life_expectancy",77.3
+"North Macedonia","infant_mortality",7
+"Iceland","maternal_mortality",3
+"Iceland","life_expectancy",84
+"Iceland","infant_mortality",1.6
+"Czechia","maternal_mortality",3
+"Czechia","life_expectancy",78.6
+"Czechia","infant_mortality",2.6
+"Croatia","maternal_mortality",3
+"Croatia","life_expectancy",77.7
+"Croatia","infant_mortality",8.4
+"United Arab Emirates","maternal_mortality",3
+"United Arab Emirates","life_expectancy",79.9
+"United Arab Emirates","infant_mortality",5
+"Slovenia","maternal_mortality",3
+"Slovenia","life_expectancy",82.2
+"Slovenia","infant_mortality",1.5
+"Australia","maternal_mortality",2
+"Australia","life_expectancy",83.5
+"Australia","infant_mortality",2.9
+"Israel","maternal_mortality",2
+"Israel","life_expectancy",83.1
+"Israel","infant_mortality",2.8
+"Poland","maternal_mortality",2
+"Poland","life_expectancy",76.7
+"Poland","infant_mortality",4.9
+"Belarus","maternal_mortality",1
+"Belarus","life_expectancy",74.7
+"Belarus","infant_mortality",2.1
+"Norway","maternal_mortality",1
+"Norway","life_expectancy",82.9
+"Norway","infant_mortality",1.8
+"Cook Islands","maternal_mortality",0
+"Cook Islands","life_expectancy",77.6
+"Cook Islands","infant_mortality",15.1
+"Macau","maternal_mortality",NA
+"Macau","life_expectancy",85.3
+"Macau","infant_mortality",4.4
+"Hong Kong","maternal_mortality",NA
+"Hong Kong","life_expectancy",84
+"Hong Kong","infant_mortality",2.5
+"Guernsey","maternal_mortality",NA
+"Guernsey","life_expectancy",83.6
+"Guernsey","infant_mortality",3.3
+"Jersey","maternal_mortality",NA
+"Jersey","life_expectancy",83
+"Jersey","infant_mortality",3.7
+"Liechtenstein","maternal_mortality",NA
+"Liechtenstein","life_expectancy",83
+"Liechtenstein","infant_mortality",3.9
+"Anguilla","maternal_mortality",NA
+"Anguilla","life_expectancy",82.6
+"Anguilla","infant_mortality",3
+"Cayman Islands","maternal_mortality",NA
+"Cayman Islands","life_expectancy",82.5
+"Cayman Islands","infant_mortality",7.3
+"Isle of Man","maternal_mortality",NA
+"Isle of Man","life_expectancy",82.5
+"Isle of Man","infant_mortality",4.1
+"Bermuda","maternal_mortality",NA
+"Bermuda","life_expectancy",82.5
+"Bermuda","infant_mortality",2.1
+"Saint Pierre and Miquelon","maternal_mortality",NA
+"Saint Pierre and Miquelon","life_expectancy",81.8
+"Saint Pierre and Miquelon","infant_mortality",7.8
+"Faroe Islands","maternal_mortality",NA
+"Faroe Islands","life_expectancy",81.7
+"Faroe Islands","infant_mortality",5.7
+"Taiwan","maternal_mortality",NA
+"Taiwan","life_expectancy",81.6
+"Taiwan","infant_mortality",3.8
+"Turks and Caicos Islands","maternal_mortality",NA
+"Turks and Caicos Islands","life_expectancy",81.3
+"Turks and Caicos Islands","infant_mortality",11.1
+"Wallis and Futuna","maternal_mortality",NA
+"Wallis and Futuna","life_expectancy",81.1
+"Wallis and Futuna","infant_mortality",3.9
+"Saint Martin","maternal_mortality",NA
+"Saint Martin","life_expectancy",81
+"Saint Martin","infant_mortality",6.5
+"Saint Barthelemy","maternal_mortality",NA
+"Saint Barthelemy","life_expectancy",81
+"Saint Barthelemy","infant_mortality",6.5
+"Gibraltar","maternal_mortality",NA
+"Gibraltar","life_expectancy",80.9
+"Gibraltar","infant_mortality",6
+"Saint Helena, Ascension, and Tristan da Cunha","maternal_mortality",NA
+"Saint Helena, Ascension, and Tristan da Cunha","life_expectancy",80.9
+"Saint Helena, Ascension, and Tristan da Cunha","infant_mortality",18.1
+"Virgin Islands","maternal_mortality",NA
+"Virgin Islands","life_expectancy",80.7
+"Virgin Islands","infant_mortality",7.3
+"British Virgin Islands","maternal_mortality",NA
+"British Virgin Islands","life_expectancy",80.1
+"British Virgin Islands","infant_mortality",13.4
+"Curacao","maternal_mortality",NA
+"Curacao","life_expectancy",79.9
+"Curacao","infant_mortality",7.5
+"Sint Maarten","maternal_mortality",NA
+"Sint Maarten","life_expectancy",79.7
+"Sint Maarten","infant_mortality",7.6
+"New Caledonia","maternal_mortality",NA
+"New Caledonia","life_expectancy",79.3
+"New Caledonia","infant_mortality",4.8
+"French Polynesia","maternal_mortality",NA
+"French Polynesia","life_expectancy",78.9
+"French Polynesia","infant_mortality",4.3
+"Aruba","maternal_mortality",NA
+"Aruba","life_expectancy",78.5
+"Aruba","infant_mortality",11.5
+"Guam","maternal_mortality",NA
+"Guam","life_expectancy",78
+"Guam","infant_mortality",10.9
+"Northern Mariana Islands","maternal_mortality",NA
+"Northern Mariana Islands","life_expectancy",77.1
+"Northern Mariana Islands","infant_mortality",11.9
+"Montserrat","maternal_mortality",NA
+"Montserrat","life_expectancy",76.1
+"Montserrat","infant_mortality",9.7
+"American Samoa","maternal_mortality",NA
+"American Samoa","life_expectancy",75.8
+"American Samoa","infant_mortality",9.7
+"Greenland","maternal_mortality",NA
+"Greenland","life_expectancy",74.5
+"Greenland","infant_mortality",8.5
+"Kosovo","maternal_mortality",NA
+"Kosovo","life_expectancy",73.1
+"Kosovo","infant_mortality",22.9

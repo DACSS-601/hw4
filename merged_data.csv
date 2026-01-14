@@ -1,0 +1,228 @@
+"country","maternal_mortality","region","life_expectancy","infant_mortality"
+"Nigeria",993,"Africa",62.2,53.7
+"Chad",748,"Africa",60,62.5
+"South Sudan",692,"Africa",60.3,60.1
+"Central African Republic",692,"Africa",56.4,80.5
+"Liberia",628,"Africa",61.6,55.7
+"Somalia",563,"Africa",56.5,83.6
+"Afghanistan",521,"South Asia",54.4,101.3
+"Benin",518,"Africa",63,52.9
+"Guinea-Bissau",505,"Africa",64.5,46.4
+"Guinea",494,"Africa",64.6,47
+"Lesotho",478,"Africa",60.2,45.7
+"Madagascar",445,"Africa",68.8,37.5
+"Congo, Democratic Republic of the",427,"Africa",62.6,57.4
+"Burundi",392,"Africa",68.1,35.7
+"Mauritania",381,"Africa",65.9,48.9
+"Kenya",379,"Africa",70.4,26.1
+"Mali",367,"Africa",63.2,57.4
+"Cote d'Ivoire",359,"Africa",63.2,52.5
+"Zimbabwe",358,"Africa",67.2,33.4
+"Gambia, The",354,"Africa",68.4,35.7
+"Sierra Leone",354,"Africa",59.4,71.2
+"Niger",350,"Africa",60.9,64.3
+"Togo",349,"Africa",72.1,38.4
+"Haiti",328,"Central America and the Caribbean",65.6,36.8
+"Eritrea",291,"Africa",67.5,39.8
+"Tanzania",276,"Africa",70.8,29.6
+"Nauru",273,"Australia and Oceania",68.6,7.6
+"Cameroon",258,"Africa",64.2,46.1
+"Sudan",256,"Africa",67.8,40.6
+"Burkina Faso",242,"Africa",64.2,47
+"Congo, Republic of the",241,"Africa",72.9,30.6
+"Senegal",237,"Africa",70.6,31.1
+"Ghana",234,"Africa",70.1,31.2
+"Gabon",233,"Africa",70.4,26.9
+"Rwanda",229,"Africa",66.6,24.9
+"Venezuela",227,"South America",74.5,13.9
+"Malawi",225,"Africa",73,31.9
+"Ethiopia",195,"Africa",67.7,32.6
+"Timor-Leste",192,"East and Southeast Asia",70.5,32.2
+"Papua New Guinea",189,"East and Southeast Asia",70.1,32
+"Burma",185,"East and Southeast Asia",70.3,32.1
+"Angola",183,"Africa",62.9,55.6
+"Comoros",179,"Africa",67.8,54.9
+"Equatorial Guinea",174,"Africa",63.9,77.4
+"Uganda",170,"Africa",69.7,28.5
+"Tuvalu",170,"Australia and Oceania",69,27.8
+"Djibouti",162,"Africa",65.9,45.2
+"Pakistan",155,"South Asia",70.3,51.5
+"Marshall Islands",155,"Australia and Oceania",75.2,20.6
+"Botswana",155,"Africa",66.4,23.7
+"Bolivia",146,"South America",72.5,22.3
+"Nepal",142,"South Asia",73,24
+"Indonesia",140,"East and Southeast Asia",73.6,18.9
+"Namibia",139,"Africa",65.9,27.9
+"Cambodia",137,"East and Southeast Asia",71.4,27.9
+"Jamaica",130,"Central America and the Caribbean",76.3,10.7
+"Micronesia, Federated States of",129,"Australia and Oceania",75,20.9
+"Dominican Republic",124,"Central America and the Caribbean",72.6,21.7
+"Solomon Islands",123,"Australia and Oceania",77.2,19.1
+"South Africa",118,"Africa",71.9,21.9
+"Eswatini",118,"Africa",60.7,36.7
+"Yemen",118,"Middle East",68.2,44.6
+"Bangladesh",115,"South Asia",75.2,28.8
+"Laos",112,"East and Southeast Asia",69,35.4
+"Samoa",101,"Australia and Oceania",75.7,17.3
+"Vanuatu",100,"Australia and Oceania",75.7,13.7
+"Guatemala",94,"Central America and the Caribbean",73.5,25
+"Palau",89,"Australia and Oceania",75.2,10.8
+"Zambia",85,"Africa",66.9,35.6
+"Philippines",84,"East and Southeast Asia",70.8,22
+"Suriname",84,"South America",72.7,29.6
+"Mozambique",82,"Africa",58.3,58.2
+"Kiribati",80,"Australia and Oceania",68.5,31.5
+"India",80,"South Asia",68.2,30.4
+"Bahamas, The",76,"Central America and the Caribbean",76.7,9.4
+"Guyana",75,"South America",72.4,21.1
+"Sao Tome and Principe",75,"Africa",67.7,42.6
+"Saint Kitts and Nevis",74,"Central America and the Caribbean",77.6,8
+"Morocco",70,"Africa",74.2,18.3
+"Belize",67,"Central America and the Caribbean",74.3,11.3
+"Korea, North",67,"East and Southeast Asia",73.5,15.4
+"Tonga",67,"Australia and Oceania",78,11.8
+"Brazil",67,"South America",76.3,12.9
+"Iraq",66,"Middle East",73.7,18.7
+"Mauritius",66,"Africa",75.4,11.6
+"Algeria",62,"Africa",77.9,18.7
+"Nicaragua",60,"Central America and the Caribbean",74.7,14.4
+"Colombia",59,"South America",74.9,11.7
+"Libya",59,"Africa",77.7,10.7
+"Paraguay",58,"South America",78.8,22
+"Saint Vincent and the Grenadines",56,"Central America and the Caribbean",77.2,12.3
+"Ecuador",55,"South America",74.9,11.2
+"Trinidad and Tobago",54,"Central America and the Caribbean",76.5,15.1
+"Peru",51,"South America",68.9,10.8
+"Grenada",48,"Central America and the Caribbean",76.3,9
+"Vietnam",48,"East and Southeast Asia",76.1,14.1
+"Bhutan",47,"South Asia",73.7,24.3
+"Honduras",47,"Central America and the Caribbean",73.1,15.4
+"Saint Lucia",44,"Central America and the Caribbean",79.4,11.5
+"Kyrgyzstan",42,"Central Asia",72.9,24.5
+"Mexico",42,"North America",74.6,12.1
+"Seychelles",42,"Africa",76.6,10.2
+"Mongolia",41,"East and Southeast Asia",71.9,19.4
+"Cabo Verde",40,"Africa",74.3,22.4
+"El Salvador",39,"Central America and the Caribbean",75.9,11.7
+"Panama",37,"Central America and the Caribbean",79.2,14.2
+"Dominica",36,"Central America and the Caribbean",78.7,10.7
+"Tunisia",36,"Africa",77.3,11.3
+"Brunei",36,"East and Southeast Asia",78.9,10
+"Antigua and Barbuda",35,"Central America and the Caribbean",78.3,13.6
+"Cuba",35,"Central America and the Caribbean",80.1,4
+"Barbados",35,"Central America and the Caribbean",79,9.6
+"Thailand",34,"East and Southeast Asia",78.2,6.3
+"Argentina",33,"South America",78.8,9
+"Maldives",32,"South Asia",77.4,24.4
+"Jordan",31,"Middle East",76.5,13.2
+"Fiji",30,"Australia and Oceania",74.8,9.7
+"Uzbekistan",26,"Central Asia",76.2,18.2
+"Malaysia",26,"East and Southeast Asia",76.6,6.4
+"Costa Rica",24,"Central America and the Caribbean",80.3,6.7
+"Georgia",20,"Central Asia",72.8,21.7
+"Syria",20,"Middle East",74.8,15.1
+"Latvia",19,"Europe",76.4,4.7
+"Moldova",19,"Europe",70.1,13.8
+"Armenia",19,"Central Asia",76.7,11.6
+"Sri Lanka",18,"South Asia",76.8,6.8
+"Azerbaijan",18,"Central Asia",75.9,10.9
+"Egypt",17,"Africa",75,16.8
+"Bahrain",17,"Middle East",80.4,9.7
+"United States",17,"North America",80.9,5.1
+"China",16,"East and Southeast Asia",78.7,6.2
+"West Bank",16,"Middle East",76.5,15.1
+"Gaza Strip",16,"Middle East",75.5,15.1
+"Iran",16,"Middle East",75.6,14.3
+"Turkey (Turkiye)",15,"Middle East",76.7,18.4
+"Uruguay",15,"South America",78.9,8
+"Portugal",15,"Europe",81.9,2.4
+"Ukraine",15,"Europe",70.5,8.7
+"Lebanon",15,"Middle East",79.2,6.7
+"Cyprus",14,"Europe",80.2,8.1
+"Tajikistan",14,"Central Asia",71.9,21.7
+"Oman",13,"Middle East",77.4,13.9
+"Canada",12,"North America",84.2,4.3
+"Romania",12,"Europe",76.9,5.5
+"Luxembourg",12,"Europe",83.4,3.2
+"Hungary",12,"Europe",76,4.7
+"Andorra",11,"Europe",83.8,3.3
+"Serbia",11,"Europe",75.3,4.5
+"Puerto Rico",11,"Central America and the Caribbean",82.1,5.8
+"Chile",10,"South America",80.3,6.3
+"Kazakhstan",10,"Central Asia",73.3,8
+"Russia",9,"Central Asia",72.3,6.5
+"Lithuania",8,"Europe",76.1,3.6
+"Kuwait",8,"Middle East",79.6,7.2
+"United Kingdom",8,"Europe",82.2,3.8
+"Finland",8,"Europe",82.2,2.1
+"Malta",8,"Europe",83.6,4.4
+"San Marino",8,"Europe",84.2,6.2
+"France",7,"Europe",82.6,3.1
+"Albania",7,"Europe",79.9,10.3
+"New Zealand",7,"Australia and Oceania",82.9,3.3
+"Saudi Arabia",7,"Middle East",77.2,11.7
+"Italy",6,"Europe",83,3.1
+"Bosnia and Herzegovina",6,"Europe",78.5,5
+"Montenegro",6,"Europe",78.2,3.2
+"Singapore",6,"East and Southeast Asia",86.7,1.5
+"Austria",6,"Europe",82.7,3.2
+"Bulgaria",6,"Europe",76.1,7.7
+"Turkmenistan",5,"Central Asia",72.4,35.9
+"Estonia",5,"Europe",78.4,3.3
+"Greece",5,"Europe",81.9,3.4
+"Switzerland",5,"Europe",83.9,3
+"Monaco",5,"Europe",89.8,1.7
+"Ireland",4,"Europe",82,3.3
+"Qatar",4,"Middle East",80.3,6.4
+"Netherlands",4,"Europe",81.9,3.6
+"Belgium",4,"Europe",82.3,3.1
+"Denmark",4,"Europe",82.1,3
+"Korea, South",4,"East and Southeast Asia",83.4,2.8
+"Sweden",4,"Europe",82.9,2.3
+"Slovakia",4,"Europe",77.2,5.1
+"Germany",4,"Europe",81.9,3.1
+"Japan",3,"East and Southeast Asia",85.2,1.9
+"Spain",3,"Europe",83,2.4
+"North Macedonia",3,"Europe",77.3,7
+"Iceland",3,"Europe",84,1.6
+"Czechia",3,"Europe",78.6,2.6
+"Croatia",3,"Europe",77.7,8.4
+"United Arab Emirates",3,"Middle East",79.9,5
+"Slovenia",3,"Europe",82.2,1.5
+"Australia",2,"Australia and Oceania",83.5,2.9
+"Israel",2,"Middle East",83.1,2.8
+"Poland",2,"Europe",76.7,4.9
+"Belarus",1,"Europe",74.7,2.1
+"Norway",1,"Europe",82.9,1.8
+"Cook Islands",0,"Australia and Oceania",77.6,15.1
+"Macau",NA,"East and Southeast Asia",85.3,4.4
+"Hong Kong",NA,"East and Southeast Asia",84,2.5
+"Guernsey",NA,"Europe",83.6,3.3
+"Jersey",NA,"Europe",83,3.7
+"Liechtenstein",NA,"Europe",83,3.9
+"Anguilla",NA,"Central America and the Caribbean",82.6,3
+"Cayman Islands",NA,"Central America and the Caribbean",82.5,7.3
+"Isle of Man",NA,"Europe",82.5,4.1
+"Bermuda",NA,"North America",82.5,2.1
+"Saint Pierre and Miquelon",NA,"North America",81.8,7.8
+"Faroe Islands",NA,"Europe",81.7,5.7
+"Taiwan",NA,"East and Southeast Asia",81.6,3.8
+"Turks and Caicos Islands",NA,"Central America and the Caribbean",81.3,11.1
+"Wallis and Futuna",NA,"Australia and Oceania",81.1,3.9
+"Saint Martin",NA,"Central America and the Caribbean",81,6.5
+"Saint Barthelemy",NA,"Central America and the Caribbean",81,6.5
+"Gibraltar",NA,"Europe",80.9,6
+"Saint Helena, Ascension, and Tristan da Cunha",NA,"Africa",80.9,18.1
+"Virgin Islands",NA,"Central America and the Caribbean",80.7,7.3
+"British Virgin Islands",NA,"Central America and the Caribbean",80.1,13.4
+"Curacao",NA,"Central America and the Caribbean",79.9,7.5
+"Sint Maarten",NA,"Central America and the Caribbean",79.7,7.6
+"New Caledonia",NA,"Australia and Oceania",79.3,4.8
+"French Polynesia",NA,"Australia and Oceania",78.9,4.3
+"Aruba",NA,"Central America and the Caribbean",78.5,11.5
+"Guam",NA,"Australia and Oceania",78,10.9
+"Northern Mariana Islands",NA,"Australia and Oceania",77.1,11.9
+"Montserrat",NA,"Central America and the Caribbean",76.1,9.7
+"American Samoa",NA,"Australia and Oceania",75.8,9.7
+"Greenland",NA,"North America",74.5,8.5
+"Kosovo",NA,"Europe",73.1,22.9
